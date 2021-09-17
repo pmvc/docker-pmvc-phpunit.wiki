@@ -20,3 +20,6 @@ Welcome to the docker-pmvc-phpunit wiki!
 
 ## Debug
 docker run -it hillliu/pmvc-phpunit bash
+
+## COVERALLS (Code coverage)
+COVERALLS_REPO_TOKEN
