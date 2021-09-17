@@ -17,3 +17,6 @@ Welcome to the docker-pmvc-phpunit wiki!
 
 ### alpine package
 * https://pkgs.alpinelinux.org/packages
+
+## Debug
+docker run -it hillliu/pmvc-phpunit bash
